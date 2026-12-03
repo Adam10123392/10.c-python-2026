@@ -25,9 +25,9 @@ else:
 jelszo = input("Add meg a jelszavad:")
 hibak = []
 if not len (jelszo) >= 8:
-        hibak.append("Nem a jelszonak 8 karakter kell lennie")
+   hibak.append("Nem a jelszonak 8 karakter kell lennie")
 if " " in jelszo:
-        hibak.append("van szokoz")
+   hibak.append("van szokoz")
 vanszam = False
 vannagybetu = False
 for i in jelszo:
@@ -40,12 +40,20 @@ if not vannagybetu:
 if not vanszam:
         hibak.append("nincs benne szám")
 if len(hibak) == 0:
-        print("erős jelszó")
+  print("erős jelszó")
 
 else:
-        print(*hibak)
+  print(*hibak)
 def feladat3():
       szoveg = "A Python   egy   nagyszerű,   sokoldalú   nyelv!"
       szokoznelkul = szoveg.strip().lower().split("")
       jelek = [".",",","!","?"]
-      
+def feladat4():
+  homerseklet = []
+
+for _ in range(14):
+  homerseklet.append(random.randint(-5,28))
+with open('homerseklet.txt','r',encoding='utf-8') as kifajl:
+    szoveg = kifajl.readlines()
+
+szoveglista = szoveg.split(';')
