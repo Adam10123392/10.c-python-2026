@@ -1,0 +1,2 @@
+2026-12-01 08:17:44 | ERROR | Adatbazis kapcsolat sikertelen
+2026-12-01 08:22:05 | ERROR | Idotullepes a keresnel

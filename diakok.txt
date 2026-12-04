@@ -1,0 +1,4 @@
+Kiss Anna;4.5;3.8;5.0
+Nagy Bence;2.0;3.0;2.5
+Toth Eszter;5.0;4.8;4.9
+Szabo David;3.5;3.5;4.0

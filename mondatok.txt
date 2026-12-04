@@ -1,0 +1,6 @@
+A diák ellenőrzi az adatbázist.
+A robot újraindítja a hálózatot.
+A programozó újraindítja a forráskódot.
+A diák frissíti az adatbázist.
+A robot ellenőrzi az adatbázist.
+A diák újraindítja a szervert.
