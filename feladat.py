@@ -44,16 +44,44 @@ if len(hibak) == 0:
 
 else:
   print(*hibak)
-def feladat3():
-      szoveg = "A Python   egy   nagyszerű,   sokoldalú   nyelv!"
-      szokoznelkul = szoveg.strip().lower().split("")
-      jelek = [".",",","!","?"]
-def feladat4():
-  homerseklet = []
+#3.feladat
+szoveg = "A Python   egy   nagyszerű,   sokoldalú   nyelv!"
 
-for _ in range(14):
-  homerseklet.append(random.randint(-5,28))
-with open('homerseklet.txt','r',encoding='utf-8') as kifajl:
-    szoveg = kifajl.readlines()
+szoveg = szoveg.strip()
+szavak = szoveg.split()          
 
-szoveglista = szoveg.split(';')
+tiszta_szavak = []
+for szo in szavak:
+    for jel in ".,!?":
+        szo = szo.replace(jel, "")
+    tiszta_szavak.append(szo.lower())
+
+hosszu_szavak = 0
+for szo in tiszta_szavak:
+    if len(szo) > 5:
+        hosszu_szavak += 1
+
+print("Tisztított szavak:", tiszta_szavak)
+print("5 karakternél hosszabb szavak száma:", hosszu_szavak)
+
+# 4. feladat
+homersekletek = [random.randint(-5, 28) for _ in range(14)]
+
+with open("homerseklet.txt", "w", encoding="utf-8") as kifajl:
+    kifajl.write(";".join(str(h) for h in homersekletek))
+
+with open("homerseklet.txt", "r", encoding="utf-8") as fajl:
+    sor = fajl.read().strip()
+
+adatok = [int(x) for x in sor.split(";")]
+
+fagyos = 0
+for i in adatok:
+    if i < 0:
+        fagyos += 1
+
+atlag = sum(adatok) / len(adatok)
+
+print("Hőmérsékletek:", adatok)
+print("Fagyos napok száma:", fagyos)
+print(f"Átlaghőmérséklet: {atlag:.2f}")
