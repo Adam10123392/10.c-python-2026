@@ -1,5 +1,5 @@
 import random
-
+#1
 r1ndom = []
 
 for i in range(20):
@@ -22,6 +22,7 @@ elif len(paroszamok) < len(harommaloszthato):
 else:
     print("A ket lista egyenlo")
 
+#2
 jelszo = input("Add meg a jelszavad:")
 hibak = []
 if not len (jelszo) >= 8:

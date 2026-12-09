@@ -27,4 +27,4 @@ szam = int(input("Kérek egy számot: "))
 if szam % 2 == 0:
     print(f"A szám páros!")
 else:
-    print(f"A szám páratlan!")  
+    print(f"A szám páratlan!") 
